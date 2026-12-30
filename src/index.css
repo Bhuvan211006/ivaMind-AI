@@ -1,0 +1,157 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-sans: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #070B16;
+    color: #F1F5F9;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.88;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, -8px, 0);
+  }
+}
+
+@keyframes floatGentleReverse {
+  0%, 100% {
+    transform: translate3d(0, 0px, 0);
+  }
+  50% {
+    transform: translate3d(0, 7px, 0);
+  }
+}
+
+@keyframes ambientDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.78;
+  }
+  50% {
+    transform: translate3d(-24px, 18px, 0) scale(1.1);
+    opacity: 1;
+  }
+}
+
+@keyframes ambientDriftReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+    opacity: 0.74;
+  }
+  50% {
+    transform: translate3d(24px, -20px, 0) scale(1.12);
+    opacity: 1;
+  }
+}
+
+@keyframes heroGlowPulse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(0.96);
+    opacity: 0.68;
+  }
+  50% {
+    transform: translate3d(-14px, 12px, 0) scale(1.14);
+    opacity: 1;
+  }
+}
+
+@keyframes heroGlowPulseReverse {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1.08);
+    opacity: 0.96;
+  }
+  50% {
+    transform: translate3d(14px, -12px, 0) scale(0.94);
+    opacity: 0.65;
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 6.5s ease-in-out infinite;
+}
+
+.animate-float-gentle-reverse {
+  animation: floatGentleReverse 7.5s ease-in-out infinite;
+}
+
+.animate-ambient-drift {
+  animation: ambientDrift 11s ease-in-out infinite;
+}
+
+.animate-ambient-drift-reverse {
+  animation: ambientDriftReverse 13s ease-in-out infinite;
+}
+
+.animate-hero-glow {
+  animation: heroGlowPulse 7.5s ease-in-out infinite;
+}
+
+.animate-hero-glow-reverse {
+  animation: heroGlowPulseReverse 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-float-gentle,
+  .animate-float-gentle-reverse,
+  .animate-ambient-drift,
+  .animate-ambient-drift-reverse,
+  .animate-hero-glow,
+  .animate-hero-glow-reverse {
+    animation: none;
+  }
+}
+
+/* Custom React Flow dark research styling */
+.react-flow__controls button {
+  background-color: #0F172A;
+  border-color: #1E293B;
+  color: #CBD5E1;
+}
+.react-flow__controls button:hover {
+  background-color: #1E293B;
+}

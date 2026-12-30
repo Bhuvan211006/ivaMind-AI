@@ -1,0 +1,6 @@
+{
+  "name": "VivaMind AI",
+  "description": "Beyond Correct Answers. Understand the Thinking. An independent AI innovation and research project advancing multi-agent adaptive oral assessment, reasoning analysis, misconception detection, explainable evaluation, knowledge intelligence, research experimentation, and responsible AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
